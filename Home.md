@@ -1,21 +1,5 @@
 Welcome to the family-budgeter wiki!
 
-## Step 1
-
-We aim for the app to be useful for Mat:
-
-- We only have a single (monthly) budget; the user can not edit it yet (hardcoded)
-- The user can add/remove expenses (not edit)
-- The user can see the difference between this month's expenses and budget
-
-![image](https://user-images.githubusercontent.com/1439041/160273186-ed5936d8-a6d4-4cbf-b02b-7403fa2d07e3.png)
-
-**Technical constraints**
-
-- We use React
-- We use bootstrap
-- We persist using mostash (implemented & hosted by Tom, I added the documentation in the Wiki)
-
 # User Input
 
 ## Mat
