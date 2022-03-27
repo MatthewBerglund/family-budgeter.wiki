@@ -8,6 +8,7 @@ We aim for the app to be useful for Mat:
 - The user can add/remove expenses (not edit)
 - The user can see the difference between this month's expenses and budget
 
+![image](https://user-images.githubusercontent.com/1439041/160273186-ed5936d8-a6d4-4cbf-b02b-7403fa2d07e3.png)
 
 
 # User Input
