@@ -10,6 +10,11 @@ We aim for the app to be useful for Mat:
 
 ![image](https://user-images.githubusercontent.com/1439041/160273186-ed5936d8-a6d4-4cbf-b02b-7403fa2d07e3.png)
 
+**Technical constraints**
+
+- We use React
+- We use bootstrap
+- We persist using mostash (implemented & hosted by Tom, I added the documentation in the Wiki)
 
 # User Input
 
