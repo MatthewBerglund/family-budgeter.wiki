@@ -10,7 +10,10 @@ what we achieved so far with our Family Budgeter?
 - Cypress testing 
 - React testing
 
-## Video guides and Demos
+## Demo
+https://youtu.be/pObZUrN5fC4
+
+## Video guides
 
 ### How to add expenses
 https://youtu.be/GJMAJnPXz8g
